@@ -18,6 +18,10 @@
       "destination": "/api/greenville"
     },
     {
+      "source": "/shindolife",
+      "destination": "/api/shindolife"
+    },
+    {
       "source": "/checkslayer",
       "destination": "/api/checkslayer"
     },
