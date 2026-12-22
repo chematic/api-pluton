@@ -22,6 +22,10 @@
       "destination": "/api/shindolife"
     },
     {
+      "source": "/shinobi",
+      "destination": "/api/shinobi"
+    },
+    {
       "source": "/checkslayer",
       "destination": "/api/checkslayer"
     },
